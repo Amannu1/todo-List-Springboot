@@ -13,6 +13,17 @@ public class Todo {
     private boolean realized;
     private int priority;
 
+    public Todo(String name, String description, boolean realized, int priority) {
+        this.name = name;
+        this.description = description;
+        this.realized = realized;
+        this.priority = priority;
+    }
+
+    public Todo() {
+
+    }
+
     public Long getId() {
         return id;
     }
